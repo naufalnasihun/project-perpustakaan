@@ -1,0 +1,40 @@
+# Flutter
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+
+# Android / Gradle
+**/.gradle/
+**/android/.gradle/
+**/android/app/build/
+
+# IDE
+.idea/
+**/.idea/
+.vscode/
+
+# Logs
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+**/.env
+
+# Laravel
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# Laravel environment
+**/.env
+**/.env.backup
